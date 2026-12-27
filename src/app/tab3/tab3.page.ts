@@ -9,6 +9,7 @@ export class Tab3Page  {
   
   items2 = [
     
+    { title: 'programa numero 20', src:'https://ia800108.us.archive.org/28/items/imperio202620doprograma17122026-carlosdomingofernandez-ivoox185768132/imperio202620doprograma17122026-carlosdomingofernandez-ivoox185768132.mp3',image:'/assets/programa-20.jpg'},
     { title: 'programa numero 19', src:'https://ia601803.us.archive.org/4/items/imperio202619noprograma10122026-carlosdomingofernandez-ivoox185341075/imperio202619noprograma10122026-carlosdomingofernandez-ivoox185341075.mp3',image:'/assets/programa-19.jpg'},
     { title: 'programa numero 18', src:'https://ia903100.us.archive.org/2/items/imperio202618voprograma03122026-carlosdomingofernandez-ivoox184976902/imperio202618voprograma03122026-carlosdomingofernandez-ivoox184976902.mp3',image:'/assets/programa-18.jpg'},
     { title: 'programa numero 17', src:'https://archive.org/serve/imperio202617moprograma26112026-carlosdomingofernandez-ivoox184608495/imperio202617moprograma26112026-carlosdomingofernandez-ivoox184608495.mp3',image:'/assets/programa-17.jpg'},
